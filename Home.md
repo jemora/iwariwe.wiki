@@ -51,13 +51,21 @@ Douglas Gutiérrez
 ## ENTORNO DE DESARROLLO:
 
 Sistema Operativo Ubuntu Studio v16.04 (https://ubuntustudio.org/)
+
 Blender v2.73 (https://www.blender.org/features/past-releases/2-73/)
+
 Python (https://www.python.org/)
+
 Framework GoDot (https://godotengine.org/)
+
 Kritas v2.8.1 (https://krita.org/es/)
+
 Inkscape v0.48 (https://inkscape.org/es/)
+
 Gimp v2.8 (https://www.gimp.org/)
+
 Snapcraft (http://snapcraft.io/)
+
 
 ## ENTORNO DE USO:
 
