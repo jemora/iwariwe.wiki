@@ -38,15 +38,18 @@ Una segunda versión del juego está ya en análisis y abordará los aspectos de
 
 ## EQUIPO DE DESARROLLO:
 Ing. Jaime Ernesto Mora (Coordinador de Desarrollo Tecnológico UT Fundacite – Líder de Proyecto)
-Lic. Jarcelo Ochoa (Analista de Diseño y Desarrollo de Aplicaciones 2D/3D)
+
+Lic. Jarcelo Ochoa (Codificación, Analista de Diseño y Desarrollo de Aplicaciones 2D/3D)
+
 Thaririwe Enzo Pokoweya (Enlace Yanomami – Concepto e idea histórias Yanomami)
+
 Dra. Ana Maria Tamayo (Dirección de Salud Indígena Amazonas)
+
 Mateo Blanco (Pueblo Yanomami)
+
 Mayra Yuave (Pueblo Jivi – Concepto e idea histórias Jivi / Agricultura Alternativa)
-Tibisay Correa (Pueblo Baré – Documentación)
+
 Carlos Romero (Guión y medios)
-Omar Nimo
-Douglas Gutiérrez
 
 ## ENTORNO DE DESARROLLO:
 
